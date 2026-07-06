@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s # Prometheus har 5 second me target se data pull/scrape karega
+
+scrape_configs:
+  - job_name: 'my-linux-server'
+    static_configs:
+      - targets: ['node-exporter:9100'] # Docker network ke throug node exporter ka default target address
